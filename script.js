@@ -8,7 +8,7 @@ const publicacoes = [
     local: "ESPAÇO CALABOCA / Transmissão Online",
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
-    imagem: "https://s2-g1.glbimg.com/tegdyvBs-_hIxTdyqAm1WyrEZHI=/0x0:1020x765/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/N/2/CIBD1BTJqQa1G5l8awDQ/foto-1.jpg",
+    imagem: "",
     link: "https://github.com"
   },
   {
@@ -20,7 +20,7 @@ const publicacoes = [
     local: "Setor de Tecnologia",
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
     conteudo: "FOI IMPLANTADO NO DIA 11 DE DESZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
-    imagem: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+    imagem: "",
     link: ""
   },
   {
@@ -32,7 +32,7 @@ const publicacoes = [
     local: "SANTÍSSIMO RESORT",
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
-    imagem: "https://www.hospitalpresidente.com.br/wp-content/uploads/2023/02/cardiologista-1536x1048-1.jpg: ""
+    imagem: " ""
   }
 ];
 
