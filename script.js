@@ -8,7 +8,7 @@ const publicacoes = [
     local: "ESPAÇO CALABOCA / Transmissão Online",
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
-    imagem: "https://www.barbacenamais.com.br/images/Afya.jpg",
+    imagem: "https://s2-g1.glbimg.com/tegdyvBs-_hIxTdyqAm1WyrEZHI=/0x0:1020x765/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/N/2/CIBD1BTJqQa1G5l8awDQ/foto-1.jpg",
     link: "https://github.com"
   },
   {
