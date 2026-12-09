@@ -19,7 +19,7 @@ const publicacoes = [
     data: "11 de Dezembro de 2026",
     local: "Setor de Tecnologia",
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
-    conteudo: "A nova ferramenta já está disponível para todos os usuários, oferecendo acompanhamento de protocolos e painéis informativos integrados.",
+    conteudo: "FOI IMPLANTADO NO DIA 11 DE DESZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
     imagem: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
     link: ""
   },
