@@ -3,7 +3,7 @@ const publicacoes = [
     id: 1,
     tipo: "evento",
     destaque: true,
-    titulo: "Confraternizção AFYA SJDR",
+    titulo: "Confraternização AFYA SJDR",
     data: "11 de Dezembro de 2026 • 13h00",
     local: "ESPAÇO CALABOCA / Transmissão Online",
     resumo: "Comemora mais um ano que passou.",
@@ -19,7 +19,7 @@ const publicacoes = [
     data: "11 de Dezembro de 2026",
     local: "Setor de Tecnologia",
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
-    conteudo: "FOI IMPLANTADO NO DIA 11 DE DESZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
+    conteudo: "FOI IMPLANTADO NO DIA 11 DE DEZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
     imagem: "imagemafya.jpg",
     link: ""
   },
@@ -28,11 +28,12 @@ const publicacoes = [
     tipo: "evento",
     destaque: false,
     titulo: "CAMED",
-    data: "13 de NOVEMBRO de 2026 • 15h30",
+    data: "13 de Novembro de 2026 • 15h30",
     local: "SANTÍSSIMO RESORT",
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
     imagem: "imagemafya.jpg",
+    link: ""
   }
 ];
 
