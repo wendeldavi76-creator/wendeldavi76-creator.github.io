@@ -27,13 +27,12 @@ const publicacoes = [
     id: 3,
     tipo: "evento",
     destaque: false,
-    titulo: "Torneio Regional — Final do Campeonato",
-    data: "20 de Dezembro de 2026 • 15h30",
-    local: "Estádio Municipal",
-    resumo: "Grande decisão reúne as duas melhores equipes da temporada em partida única.",
+    titulo: "CAMED",
+    data: "13 de NOVEMBRO de 2026 • 15h30",
+    local: "SANTÍSSIMO RESORT",
+    resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
-    imagem: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80",
-    link: ""
+    imagem: "https://www.hospitalpresidente.com.br/wp-content/uploads/2023/02/cardiologista-1536x1048-1.jpg: ""
   }
 ];
 
