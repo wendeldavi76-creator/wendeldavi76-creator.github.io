@@ -8,7 +8,7 @@ const publicacoes = [
     local: "ESPAÇO CALABOCA / Transmissão Online",
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
-    imagem: "",
+    imagem: "imagemafya.jpg",
     link: "https://github.com"
   },
   {
@@ -20,7 +20,7 @@ const publicacoes = [
     local: "Setor de Tecnologia",
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
     conteudo: "FOI IMPLANTADO NO DIA 11 DE DESZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
-    imagem: "",
+    imagem: "imagemafya.jpg",
     link: ""
   },
   {
@@ -32,7 +32,7 @@ const publicacoes = [
     local: "SANTÍSSIMO RESORT",
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
-    imagem: " ""
+    imagem: "imagemafya.jpg",
   }
 ];
 
