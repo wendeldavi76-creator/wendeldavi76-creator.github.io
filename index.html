@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Eventos & Notícias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-content">
+      <a href="#" class="logo">Radar<span>Info</span></a>
+      <nav>
+        <button class="filter-btn active" data-filter="todos">Tudo</button>
+        <button class="filter-btn" data-filter="noticia">Notícias</button>
+        <button class="filter-btn" data-filter="evento">Eventos</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Destaque Principal -->
+    <section id="destaque" class="hero-card"></section>
+
+    <!-- Listagem Geral -->
+    <section class="feed-section">
+      <div class="section-header">
+        <h2 id="titulo-secao">Últimas Atualizações</h2>
+        <input type="search" id="busca" placeholder="Buscar por título ou local...">
+      </div>
+      <div id="grid-conteudo" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Modal de Leitura Completa -->
+  <dialog id="modal-leitura">
+    <div class="modal-box">
+      <button id="fechar-modal" class="close-btn">&times;</button>
+      <span id="modal-tag" class="tag"></span>
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-meta" class="meta"></p>
+      <img id="modal-img" src="" alt="">
+      <div id="modal-texto" class="modal-body"></div>
+      <a id="modal-link" href="#" target="_blank" class="btn-externo">Acessar Link / Inscrição</a>
+    </div>
+  </dialog>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Portal de Eventos & Notícias — Hospedado no GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
