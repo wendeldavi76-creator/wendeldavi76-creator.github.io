@@ -8,7 +8,7 @@ const publicacoes = [
     local: "ESPAÇO CALABOCA / Transmissão Online",
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
-    imagem: "imagemafya.jpg",
+    imagem: "afya.png.jpg",
     link: "https://github.com"
   },
   {
