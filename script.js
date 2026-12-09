@@ -32,7 +32,7 @@ const publicacoes = [
     local: "SANTÍSSIMO RESORT",
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
-    imagem: "afya.png.jpg",
+    imagem: "imagemafya.jpg",
     link: ""
   }
 ];
