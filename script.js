@@ -3,12 +3,12 @@ const publicacoes = [
     id: 1,
     tipo: "evento",
     destaque: true,
-    titulo: "Semana de Tecnologia e Inovação 2026",
-    data: "15 de Dezembro de 2026 • 19h00",
-    local: "Auditório Principal / Transmissão Online",
-    resumo: "Palestras sobre cibersegurança, infraestrutura de redes e desenvolvimento de sistemas.",
+    titulo: "Confraternizção AFYA SJDR",
+    data: "11 de Dezembro de 2026 • 13h00",
+    local: "ESPAÇO CALABOCA / Transmissão Online",
+    resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
-    imagem: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80",
+    imagem: "",
     link: "https://github.com"
   },
   {
