@@ -1,11 +1,12 @@
 :root {
-  --bg: #f8fafc;
+  --bg: #fdf2f8;
   --surface: #ffffff;
   --text: #0f172a;
   --muted: #64748b;
-  --primary: #2563eb;
+  --primary: #d90368;
   --event: #059669;
-  --border: #e2e8f0;
+  --border: #fbcfe8;
+}
 }
 
 * {
