@@ -9,7 +9,7 @@ const publicacoes = [
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
     imagem: "afya.png.jpg",
-    video: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    video: "https://nreeducacional-my.sharepoint.com/:v:/r/personal/wendel_paula_afya_com_br/Documents/%C3%81rea%20de%20Trabalho/Projeto%20de%20V%C3%ADdeo%202.mp4?d=w361853bdc3e54f29b98401c3c6e86e7d&csf=1&web=1&e=4aFUyV",
     link: "https://github.com"
   },
   {
@@ -22,7 +22,7 @@ const publicacoes = [
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
     conteudo: "FOI IMPLANTADO NO DIA 11 DE DEZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
     imagem: "imagemafya.jpg",
-    video: "",
+    video: "https://nreeducacional-my.sharepoint.com/:v:/r/personal/wendel_paula_afya_com_br/Documents/%C3%81rea%20de%20Trabalho/Projeto%20de%20V%C3%ADdeo%202.mp4?d=w361853bdc3e54f29b98401c3c6e86e7d&csf=1&web=1&e=4aFUyV",
     link: ""
   },
   {
