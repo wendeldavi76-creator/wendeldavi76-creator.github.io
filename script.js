@@ -13,6 +13,19 @@ const publicacoes = [
     link: "https://github.com"
   },
   {
+    id: 4,
+    tipo: "noticia",
+    destaque: false,
+    titulo: "TI DESENVOLVE PROJETOS PARA 2027",
+    data: "10 de Dezembro de 2026",
+    local: "AFYA SJDR",
+    resumo: "SETOR DE TI CRIA SOLUÇÕES TECNOLÓGICAS PARA MELHORAR A UNIDADE EM 2027.",
+    conteudo: "SETOR DE TI CRIA SOLUÇÕES TECNOLÓGICAS PARA MELHORAR A UNIDADE EM 2027",
+    imagem: "afya.png.jpg",
+    video: "videoafya.mp4",
+    link: ""
+  },
+  {
     id: 2,
     tipo: "noticia",
     destaque: false,
