@@ -9,6 +9,7 @@ const publicacoes = [
     resumo: "Comemora mais um ano que passou.",
     conteudo: "Participe da nossa programação especial com painéis técnicos, demonstrações práticas e networking com profissionais da área de TI.\n\nInscrições gratuitas com emissão de certificado.",
     imagem: "afya.png.jpg",
+    video: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
     link: "https://github.com"
   },
   {
@@ -21,6 +22,7 @@ const publicacoes = [
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
     conteudo: "FOI IMPLANTADO NO DIA 11 DE DEZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
     imagem: "imagemafya.jpg",
+    video: "",
     link: ""
   },
   {
@@ -33,6 +35,7 @@ const publicacoes = [
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
     imagem: "imagemafya.jpg",
+    video: "",
     link: ""
   }
 ];
@@ -81,13 +84,35 @@ function renderizarGrid() {
   `).join("");
 }
 
+function gerarPlayerVideo(url) {
+  if (!url) return "";
+  if (url.includes("youtube.com") || url.includes("youtu.be")) {
+    const match = url.match(/(?:v=|\/)([0-9A-Za-z_-]{11})/);
+    const videoId = match ? match[1] : "";
+    return `<iframe width="100%" height="315" style="border-radius: 8px; margin: 1rem 0; border: none;" src="https://www.youtube.com/embed/${videoId}" allowfullscreen></iframe>`;
+  }
+  return `<video controls style="width: 100%; border-radius: 8px; margin: 1rem 0;"><source src="${url}" type="video/mp4"></video>`;
+}
+
 function abrirModal(id) {
   const item = publicacoes.find(p => p.id === id);
   document.getElementById("modal-tag").textContent = item.tipo;
   document.getElementById("modal-tag").className = `tag ${item.tipo}`;
   document.getElementById("modal-titulo").textContent = item.titulo;
   document.getElementById("modal-meta").textContent = `${item.data} • ${item.local}`;
-  document.getElementById("modal-img").src = item.imagem;
+
+  const imgEl = document.getElementById("modal-img");
+  const videoEl = document.getElementById("modal-video");
+
+  if (item.video) {
+    imgEl.style.display = "none";
+    videoEl.innerHTML = gerarPlayerVideo(item.video);
+  } else {
+    imgEl.style.display = "block";
+    imgEl.src = item.imagem;
+    videoEl.innerHTML = "";
+  }
+
   document.getElementById("modal-texto").textContent = item.conteudo;
 
   const linkBtn = document.getElementById("modal-link");
@@ -101,8 +126,13 @@ function abrirModal(id) {
   modal.showModal();
 }
 
-document.getElementById("fechar-modal").onclick = () => modal.close();
-modal.onclick = (e) => { if (e.target === modal) modal.close(); };
+function fecharModal() {
+  document.getElementById("modal-video").innerHTML = "";
+  modal.close();
+}
+
+document.getElementById("fechar-modal").onclick = fecharModal;
+modal.onclick = (e) => { if (e.target === modal) fecharModal(); };
 
 filterBtns.forEach(btn => {
   btn.onclick = () => {
@@ -114,6 +144,9 @@ filterBtns.forEach(btn => {
 });
 
 buscaEl.oninput = renderizarGrid;
+
+renderizarDestaque();
+renderizarGrid();
 
 renderizarDestaque();
 renderizarGrid();
