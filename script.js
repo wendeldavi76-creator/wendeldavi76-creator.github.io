@@ -34,8 +34,8 @@ const publicacoes = [
     local: "Setor de Tecnologia",
     resumo: "Plataforma reduz o tempo de espera e centraliza solicitações em tempo real.",
     conteudo: "FOI IMPLANTADO NO DIA 11 DE DEZEMBRO DE 2026 O SISTEMA DA SHOSP JUNTO COM A TELEMEDICINA.",
-    imagem: "imagemafya.jpg",
-    video: "https://nreeducacional-my.sharepoint.com/:v:/r/personal/wendel_paula_afya_com_br/Documents/%C3%81rea%20de%20Trabalho/Projeto%20de%20V%C3%ADdeo%202.mp4?d=w361853bdc3e54f29b98401c3c6e86e7d&csf=1&web=1&e=4aFUyV",
+    imagem: "afya.png.jpg",
+    video: "",
     link: ""
   },
   {
@@ -47,7 +47,7 @@ const publicacoes = [
     local: "SANTÍSSIMO RESORT",
     resumo: "EVENTO DE CARDIOLOGIA.",
     conteudo: "Abertura dos portões às 14h00. Entrada franca para toda a comunidade.",
-    imagem: "imagemafya.jpg",
+    imagem: "afya.png.jpg",
     video: "",
     link: ""
   }
@@ -104,7 +104,7 @@ function gerarPlayerVideo(url) {
     const videoId = match ? match[1] : "";
     return `<iframe width="100%" height="315" style="border-radius: 8px; margin: 1rem 0; border: none;" src="https://www.youtube.com/embed/${videoId}" allowfullscreen></iframe>`;
   }
-  return `<video controls style="width: 100%; border-radius: 8px; margin: 1rem 0;"><source src="${url}" type="video/mp4"></video>`;
+  return `<video controls playsinline style="width: 100%; border-radius: 8px; margin: 1rem 0;"><source src="${url}" type="video/mp4"></video>`;
 }
 
 function abrirModal(id) {
@@ -157,9 +157,6 @@ filterBtns.forEach(btn => {
 });
 
 buscaEl.oninput = renderizarGrid;
-
-renderizarDestaque();
-renderizarGrid();
 
 renderizarDestaque();
 renderizarGrid();
